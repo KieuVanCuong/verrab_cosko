@@ -39,7 +39,7 @@ function Header() {
 function HomePage() {
   const apps = [
     {
-      name: 'File Recovery: Restore Photos',
+      name: 'Document Reader & PDF Editor',
       image: bannerApp,
       link: 'https://play.google.com/store/apps/details?id='
     }
